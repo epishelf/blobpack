@@ -1,6 +1,6 @@
 """Read the live demo dataset three ways.
 
-Runs against https://huggingface.co/datasets/MilkClouds/blobpack-demo
+Runs against https://huggingface.co/datasets/epishelf/blobpack-demo
 (PASS images, LibriSpeech audio, PushT episode video); nothing is
 downloaded up front except one small table and, at the end, one shard:
 
@@ -14,7 +14,7 @@ from huggingface_hub import hf_hub_download
 
 from blobpack import PackSet
 
-REPO = "MilkClouds/blobpack-demo"
+REPO = "epishelf/blobpack-demo"
 
 # 1) streamed by reference: the table holds plain strings, and each blob
 #    is one ranged request against the Hub
