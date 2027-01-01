@@ -242,7 +242,7 @@ packs = PackSet(f"hf://datasets/{REPO}/media")  # no download; ranged reads
 [examples/hf_hub.py](examples/hf_hub.py) runs the whole loop, and a live
 three-domain demo — PASS images, LibriSpeech utterances, and PushT
 episodes — is up at
-[MilkClouds/blobpack-demo](https://huggingface.co/datasets/MilkClouds/blobpack-demo).
+[epishelf/blobpack-demo](https://huggingface.co/datasets/epishelf/blobpack-demo).
 
 ## Migrating from other formats
 
